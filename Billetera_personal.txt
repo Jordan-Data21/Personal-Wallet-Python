@@ -1,0 +1,5 @@
+Ropa, 15000,  Cuidado
+Cantones, 1500,  Comida
+Comida Perro, 5000,  Mascota
+Ups, 24000, Hogar
+Skin care, 30000, Cuidado
